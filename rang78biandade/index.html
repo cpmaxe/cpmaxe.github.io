@@ -1,0 +1,905 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>让78变大的小视频_短视频拍摄技巧_手机视频剪辑教程</title>
+<meta name="description" content="让78变大的小视频创作指南：短视频拍摄技巧、手机视频剪辑教程与选题脚本方法，帮助创作者提升播放量与完播率，打造高转化的品牌短视频内容。">
+<meta name="keywords" content="让78变大的小视频,短视频拍摄技巧,手机视频剪辑教程,短视频脚本,视频完播率">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="让78变大的小视频_短视频拍摄技巧_手机视频剪辑教程">
+<meta property="og:description" content="从选题脚本、拍摄运镜到剪辑节奏，系统讲解让78变大的小视频创作方法，附实操清单与常见问题解答。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.videogrow78.cn/">
+<style>
+:root{
+  --brand:#2f6bff;
+  --brand-deep:#1b3fbf;
+  --brand-soft:#e8efff;
+  --accent:#ff7a45;
+  --accent-soft:#fff1e9;
+  --ink:#141a2b;
+  --ink-2:#3d4761;
+  --ink-3:#6b7590;
+  --line:#dfe4f0;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(20,26,43,.08);
+  --shadow-lg:0 16px 44px rgba(27,63,191,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* ============ 顶部栏 ============ */
+.topbar{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.topbar-inner{
+  display:flex;align-items:center;gap:1rem;
+  min-height:64px;
+}
+.logo{
+  font-size:1.18rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-deep);white-space:nowrap;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo-dot{
+  width:12px;height:12px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  box-shadow:0 0 0 4px var(--brand-soft);
+}
+.nav-toggle{
+  margin-left:auto;display:none;background:none;border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1.1rem;color:var(--ink-2);
+}
+.nav{
+  display:flex;gap:.25rem;margin-left:auto;flex-wrap:wrap;
+}
+.nav a{
+  padding:.5rem .85rem;border-radius:10px;font-size:.95rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus{background:var(--brand-soft);color:var(--brand-deep)}
+.nav a.active{background:var(--brand);color:#fff}
+.search-box{
+  display:flex;align-items:center;gap:.35rem;
+  border:1px solid var(--line);border-radius:999px;
+  padding:.3rem .5rem .3rem .85rem;background:#fff;min-width:170px;
+}
+.search-box input{
+  border:0;outline:0;font-size:.9rem;width:100%;background:transparent;color:var(--ink);
+}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.3rem .75rem;font-size:.85rem;
+}
+.search-box button:hover{background:var(--brand-deep)}
+
+/* ============ Hero ============ */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(130deg,#16205a 0%,#2646a8 48%,#2f6bff 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 12%,rgba(255,122,69,.42),transparent 52%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;
+  padding:4rem 0 4.2rem;
+}
+.hero-tag{
+  display:inline-block;font-size:.82rem;letter-spacing:.08em;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.34);
+  padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.7rem,3.6vw,2.75rem);line-height:1.28;margin:0 0 1rem;font-weight:800;
+}
+.hero h1 em{font-style:normal;color:#ffc9a8}
+.hero p{color:rgba(255,255,255,.88);font-size:1.02rem;margin:0 0 1.6rem;max-width:44ch}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.72rem 1.5rem;border-radius:999px;font-size:.95rem;font-weight:600;
+  border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 24px rgba(255,122,69,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(255,122,69,.45)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.24)}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow-lg);
+  border:1px solid rgba(255,255,255,.28);position:relative;
+}
+.hero-figure img{aspect-ratio:16/11;object-fit:cover}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;
+  background:linear-gradient(transparent,rgba(9,14,40,.82));
+  color:#fff;font-size:.85rem;padding:1.6rem .95rem .8rem;
+}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.8rem;
+}
+.hero-stats div{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);
+  border-radius:14px;padding:.85rem .9rem;
+}
+.hero-stats b{display:block;font-size:1.35rem;line-height:1.3}
+.hero-stats span{font-size:.8rem;color:rgba(255,255,255,.82)}
+
+/* ============ 通用 section ============ */
+section{padding:4rem 0}
+.sec-head{max-width:760px;margin-bottom:2rem}
+.sec-kicker{
+  font-size:.8rem;letter-spacing:.16em;color:var(--brand);font-weight:700;
+  text-transform:uppercase;margin-bottom:.5rem;display:block;
+}
+.sec-head h2{
+  font-size:clamp(1.35rem,2.6vw,2rem);margin:0 0 .8rem;line-height:1.35;font-weight:800;
+}
+.sec-head p{margin:0;color:var(--ink-3);font-size:.98rem}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* ============ 卡片网格 ============ */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:var(--brand-soft)}
+.card > figure{margin:0;overflow:hidden;position:relative}
+.card img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover img{transform:scale(1.06)}
+.card-body{padding:1.15rem 1.25rem 1.35rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.badge{
+  align-self:flex-start;font-size:.75rem;font-weight:700;letter-spacing:.04em;
+  background:var(--brand-soft);color:var(--brand-deep);
+  padding:.2rem .6rem;border-radius:999px;
+}
+.badge.warm{background:var(--accent-soft);color:#c14a25}
+.card h3{margin:0;font-size:1.05rem;line-height:1.5;font-weight:700}
+.card p{margin:0;font-size:.9rem;color:var(--ink-3)}
+.card-foot{
+  margin-top:auto;display:flex;align-items:center;gap:.6rem;
+  padding-top:.7rem;border-top:1px dashed var(--line);font-size:.82rem;color:var(--ink-3);
+}
+.like-btn{
+  margin-left:auto;border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.25rem .7rem;font-size:.8rem;display:inline-flex;gap:.3rem;
+  align-items:center;transition:background .2s,color .2s,border-color .2s;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.like-btn.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.hide{display:none !important}
+.empty-hint{
+  text-align:center;color:var(--ink-3);padding:2rem;border:1px dashed var(--line);
+  border-radius:var(--radius);background:#fff;font-size:.95rem;
+}
+
+/* ============ 筛选标签 ============ */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.42rem 1rem;font-size:.88rem;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+
+/* ============ 特色内容块 ============ */
+.feature{
+  display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center;
+}
+.feature img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.feature h3{font-size:1.3rem;margin:0 0 .8rem}
+.feature p{color:var(--ink-2);margin:0 0 1rem;font-size:.97rem}
+.checklist{list-style:none;padding:0;margin:0 0 1.2rem;display:grid;gap:.5rem}
+.checklist li{position:relative;padding-left:1.6rem;font-size:.94rem;color:var(--ink-2)}
+.checklist li::before{
+  content:"";position:absolute;left:0;top:.55rem;width:.7rem;height:.4rem;
+  border-left:2px solid var(--brand);border-bottom:2px solid var(--brand);
+  transform:rotate(-45deg);
+}
+
+/* ============ 数据条 ============ */
+.stats-band{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2rem;
+}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.3rem;text-align:left;
+}
+.stat b{display:block;font-size:1.9rem;color:var(--brand-deep);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-3)}
+
+/* ============ 文章/列表 ============ */
+.article-list{display:grid;gap:1.1rem}
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem 1.4rem;transition:border-color .2s,box-shadow .2s;
+}
+.article:hover{border-color:var(--brand-soft);box-shadow:var(--shadow)}
+.article h3{margin:0 0 .45rem;font-size:1.05rem}
+.article .meta{font-size:.8rem;color:var(--ink-3);margin-bottom:.5rem}
+.article p{margin:0;font-size:.93rem;color:var(--ink-2)}
+
+/* ============ FAQ ============ */
+.faq{display:grid;gap:.8rem}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1.05rem 1.25rem;
+  font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--brand-deep)}
+.faq-q .ic{transition:transform .25s;color:var(--brand);font-size:1.1rem;line-height:1}
+.faq-item.open .faq-q .ic{transform:rotate(45deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.25rem;
+}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1.15rem}
+.faq-a p{margin:0;font-size:.93rem;color:var(--ink-2)}
+
+/* ============ 表单 / CTA ============ */
+.cta-band{
+  background:linear-gradient(125deg,var(--brand-deep),var(--brand));
+  color:#fff;border-radius:24px;padding:2.6rem 2rem;text-align:center;
+  box-shadow:var(--shadow-lg);
+}
+.cta-band h2{margin:0 0 .7rem;font-size:clamp(1.3rem,2.4vw,1.8rem)}
+.cta-band p{margin:0 auto 1.5rem;max-width:56ch;color:rgba(255,255,255,.9);font-size:.96rem}
+.inline-form{
+  display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap;
+}
+.inline-form input{
+  border:1px solid rgba(255,255,255,.5);background:rgba(255,255,255,.14);
+  color:#fff;border-radius:999px;padding:.7rem 1.2rem;font-size:.92rem;min-width:230px;
+}
+.inline-form input::placeholder{color:rgba(255,255,255,.7)}
+.inline-form button{
+  border:0;border-radius:999px;padding:.7rem 1.6rem;font-size:.92rem;font-weight:700;
+  background:var(--accent);color:#fff;transition:transform .2s;
+}
+.inline-form button:hover{transform:translateY(-2px)}
+.form-msg{font-size:.86rem;margin-top:.8rem;min-height:1.2rem}
+
+/* ============ 页脚 ============ */
+footer{
+  background:#101733;color:rgba(255,255,255,.78);padding:3rem 0 1.5rem;font-size:.9rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;margin-bottom:2rem}
+footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+footer p{margin:0 0 .6rem;font-size:.88rem;color:rgba(255,255,255,.65)}
+footer a:hover{color:#fff;text-decoration:underline}
+.foot-list{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.14);padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+  font-size:.82rem;color:rgba(255,255,255,.55);
+}
+
+/* ============ 浮动组件 ============ */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:0;
+  background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(47,107,255,.35);
+  opacity:0;visibility:hidden;transition:all .3s;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{background:var(--brand-deep);transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,2rem);
+  background:#101733;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;z-index:80;opacity:0;pointer-events:none;transition:all .3s;
+  box-shadow:var(--shadow-lg);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ============ 响应式 ============ */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem;padding:3rem 0 3.4rem}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  body{font-size:.96rem}
+  .nav-toggle{display:inline-block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;gap:.2rem;background:#fff;
+    border-bottom:1px solid var(--line);padding:.6rem 4vw 1rem;
+    box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;opacity:0;visibility:hidden;
+    transition:max-height .3s,opacity .3s,visibility .3s;
+  }
+  .nav.open{max-height:420px;opacity:1;visibility:visible}
+  .nav a{padding:.7rem .8rem;font-size:.98rem}
+  .search-box{margin-left:auto;min-width:0;flex:1;max-width:200px}
+  .topbar-inner{flex-wrap:wrap;padding:.5rem 0}
+  .hero-stats{grid-template-columns:1fr;gap:.6rem}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr}
+  .feature{grid-template-columns:1fr}
+  .stats-band{grid-template-columns:repeat(2,1fr)}
+  section{padding:2.6rem 0}
+  .foot-grid{grid-template-columns:1fr;gap:1.5rem}
+  .cta-band{padding:2rem 1.2rem;border-radius:18px}
+}
+@media (max-width:420px){
+  .stats-band{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="logo" href="#top"><span class="logo-dot" aria-hidden="true"></span>让78变大的小视频</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    <nav class="nav" id="nav" aria-label="主导航">
+      <a href="#methods" class="active">创作方法</a>
+      <a href="#cases">案例库</a>
+      <a href="#topics">选题方向</a>
+      <a href="#tools">工具清单</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <form class="search-box" id="searchForm" role="search">
+      <label for="q" class="visually-hidden" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">搜索案例</label>
+      <input id="q" type="search" placeholder="搜索案例关键词…" autocomplete="off">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="hero-tag">短视频创作方法 · 更新至 2026 年 12 月</span>
+        <h1 id="heroTitle">让78变大的小视频：从脚本到成片的<em>系统化创作路径</em></h1>
+        <p>一条短视频能不能被看完，取决于前三秒的钩子与中段的节奏。我们把“让78变大的小视频”拆成选题、脚本、拍摄、剪辑、发布五个环节，给出可以直接照做的清单，帮助普通创作者稳定提升完播率与互动率。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#methods">查看创作方法</a>
+          <a class="btn btn-ghost" href="#cases">浏览案例库</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>86%</b><span>结构化脚本带来的完播提升样本占比</span></div>
+          <div><b>12 类</b><span>可复用的短视频拍摄技巧模板</span></div>
+          <div><b>5 步</b><span>手机视频剪辑教程标准流程</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=900&q=70" alt="创作者在桌面摊开脚本，用手机预览让78变大的小视频素材并调整剪辑节奏" loading="eager" width="900" height="620">
+        <figcaption>脚本先行、镜头克制、节奏紧凑——短视频创作的三条底线。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 方法 -->
+  <section id="methods" class="alt" aria-labelledby="methodsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Methods</span>
+        <h2 id="methodsTitle">让78变大的小视频的三个核心环节</h2>
+        <p>不少创作者把精力都花在特效上，却忽略了结构。以下三个环节决定了一条小视频的底盘，做好之后，画质与花字只是加分项。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=700&q=70" alt="创作者在白板前梳理短视频脚本结构，标注前三秒钩子与转折点" loading="lazy" width="700" height="440"></figure>
+          <div class="card-body">
+            <span class="badge">脚本</span>
+            <h3>三句式钩子结构</h3>
+            <p>开场用一个反差、一个数字或一个疑问把观众留住，中段给出可验证的步骤，结尾留一个明确的动作指令。三句式结构简单，却对应了短视频平台最看重的留存逻辑。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=700&q=70" alt="创作者在室内使用手机支架取景，练习短视频拍摄技巧中的固定机位构图" loading="lazy" width="700" height="440"></figure>
+          <div class="card-body">
+            <span class="badge">拍摄</span>
+            <h3>固定机位与自然光</h3>
+            <p>把手机放在稳定支架上，机位高度与视线齐平；自然光从侧前方打好，减少顶光造成的阴影。固定机位能显著降低观众疲劳，也让后期的字幕与贴纸更好对齐。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=700&q=70" alt="剪辑软件时间线上排列着短视频素材，创作者正在进行手机视频剪辑教程的节奏调整" loading="lazy" width="700" height="440"></figure>
+          <div class="card-body">
+            <span class="badge">剪辑</span>
+            <h3>节奏：剪掉每一句废话</h3>
+            <p>打开波形逐段听，凡是停顿超过半秒、重复表态、口误重来的片段全部剪掉。成片时长控制在一分半以内，单位时间的信息密度越高，观众越容易看完。</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="feature" style="margin-top:3rem">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=70" alt="两位创作者共同复盘小视频的分镜脚本与拍摄清单，讨论如何让78变大的小视频更有节奏" loading="lazy" width="800" height="520">
+        </figure>
+        <div>
+          <h3>拍摄前先把这张清单过一遍</h3>
+          <p>专业与业余的差距，常常不在设备，而在“开拍前有没有准备”。我们把高频翻车点整理成一份可勾选的清单，拍摄前花三分钟核对，能省下大量重拍时间。</p>
+          <ul class="checklist">
+            <li>手机电量与存储空间是否留出 30% 余量</li>
+            <li>麦克风是否接好，安静环境是否有回声</li>
+            <li>机位高度、背景杂物、画面纵向水平是否确认</li>
+            <li>脚本是否已拆成 5 到 8 个短句，标注换镜点</li>
+            <li>是否有统一的封面字与话题标签方案</li>
+          </ul>
+          <a class="btn btn-primary" href="#tools" style="background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(47,107,255,.3)">查看工具清单</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 案例库 -->
+  <section id="cases" aria-labelledby="casesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Case Studies</span>
+        <h2 id="casesTitle">案例库：可对照参考的小视频实践</h2>
+        <p>每一条案例都标注了类型与关键手法，点击标签可以筛选。点赞按钮会记录你的状态，方便回头再看。</p>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="案例分类筛选">
+        <button class="chip on" data-filter="all">全部案例</button>
+        <button class="chip" data-filter="script">脚本结构</button>
+        <button class="chip" data-filter="shoot">拍摄运镜</button>
+        <button class="chip" data-filter="edit">剪辑节奏</button>
+        <button class="chip" data-filter="topic">选题策划</button>
+      </div>
+      <div class="grid grid-3" id="caseGrid">
+        <article class="card" data-cat="script">
+          <figure><img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=700&q=70" alt="创作者在电脑前修改短视频脚本，桌面放着分镜笔记" loading="lazy" width="700" height="440"></figure>
+          <div class="card-body">
+            <span class="badge">脚本结构</span>
+            <h3>十五秒三段式开场</h3>
+            <p>前五秒抛问题，中五秒给答案，后五秒补一个意外细节。三段式让信息节奏清晰，观众不容易在中途滑走。</p>
+            <div class="card-foot"><span>阅读 · 6 分钟</span><button class="like-btn" data-likes="128">👍 <span>128</span></button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="shoot">
+          <figure><img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=700&q=70" alt="拍摄现场使用补光灯与手机，正在进行短视频拍摄技巧的机位测试" loading="lazy" width="700" height="440"></figure>
+          <div class="card-body">
+            <span class="badge">拍摄运镜</span>
+            <h3>一次推轨胜过五个转场</h3>
+            <p>缓慢推进的镜头能把观众注意力集中到主体，比花哨的转场更耐看。推轨幅度控制在画面高度的十分之一内。</p>
+            <div class="card-foot"><span>阅读 · 4 分钟</span><button class="like-btn" data-likes="96">👍 <span>96</span></button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="edit">
+          <figure><img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=700&q=70" alt="视频剪辑界面显示多条音轨与字幕条，对应手机视频剪辑教程的节奏控制" loading="lazy" width="700" height="440"></figure>
+          <div class="card-body">
+            <span class="badge">剪辑节奏</span>
+            <h3>卡点不靠音乐靠气口</h3>
+            <p>以说话的气口作为剪辑点，比强行卡鼓点更自然。听众的注意力跟随语速起伏，节奏感由此建立。</p>
+            <div class="card-foot"><span>阅读 · 5 分钟</span><button class="like-btn" data-likes="214">👍 <span>214</span></button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="topic">
+          <figure><img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=700&q=70" alt="笔记本上写满短视频选题清单，讨论如何选题以提升推荐量" loading="lazy" width="700" height="440"></figure>
+          <div class="card-body">
+            <span class="badge warm">选题策划</span>
+            <h3>九个选题里选一个</h3>
+            <p>把同一个主题拆成九个角度，挑出手感最好的一个先拍。多角度储备能让账号在同类内容中保持稳定更新。</p>
+            <div class="card-foot"><span>阅读 · 7 分钟</span><button class="like-btn" data-likes="173">👍 <span>173</span></button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="script">
+          <figure><img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=700&q=70" alt="创作者使用笔记本与手机同步剧本，记录小视频脚本的关键词" loading="lazy" width="700" height="440"></figure>
+          <div class="card-body">
+            <span class="badge">脚本结构</span>
+            <h3>把观点写成一句人话</h3>
+            <p>书面语读出来会显得生硬。把每句脚本都读出口一遍，凡是拗口的地方直接改写成口语，观众听得懂才会留下。</p>
+            <div class="card-foot"><span>阅读 · 5 分钟</span><button class="like-btn" data-likes="87">👍 <span>87</span></button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="shoot">
+          <figure><img src="https://images.unsplash.com/photo-1536240478700-b869070f9279?auto=format&fit=crop&w=700&q=70" alt="创作者在窗边用自然光拍摄口播小视频，桌面布置简洁" loading="lazy" width="700" height="440"></figure>
+          <div class="card-body">
+            <span class="badge">拍摄运镜</span>
+            <h3>窗边自然光的三种用法</h3>
+            <p>侧光塑形、正面补光、背光轮廓。同一个人在同一扇窗前，换一个朝向就能得到完全不同的画面气质。</p>
+            <div class="card-foot"><span>阅读 · 4 分钟</span><button class="like-btn" data-likes="141">👍 <span>141</span></button></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-hint hide" id="emptyHint">没有找到匹配的案例，换一个关键词试试，例如“节奏”“脚本”“光线”。</p>
+    </div>
+  </section>
+
+  <!-- 选题方向 -->
+  <section id="topics" class="alt" aria-labelledby="topicsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Topics</span>
+        <h2 id="topicsTitle">围绕“让78变大的小视频”的四个长尾方向</h2>
+        <p>选题决定了起点。以下方向都经过实践验证，适合刚开始做短视频账号的创作者，也适合内容团队做系列化排期。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="article">
+          <h3>方向一：把方法做成可验证的小实验</h3>
+          <div class="meta">短视频脚本 · 适合口播与实拍结合</div>
+          <p>设定一个变量，比如“只改开场前五秒”，前后拍两条小视频做对比。观众喜欢看到真实的结果，这类内容天然带有说服力，也便于在评论区收集反馈，形成下一期选题。</p>
+        </article>
+        <article class="article">
+          <h3>方向二：把流程拍成一次完整的拆解</h3>
+          <div class="meta">手机视频剪辑教程 · 适合教程类账号</div>
+          <p>从打开软件到导出成片，完整呈现一次剪辑。重点讲述取舍：为什么删掉这一段、为什么保留这个停顿。观众获得的不只是操作，更是判断标准。</p>
+        </article>
+        <article class="article">
+          <h3>方向三：把失败案例做成复盘</h3>
+          <div class="meta">短视频拍摄技巧 · 适合经验分享类账号</div>
+          <p>播放量低的视频同样有内容价值。挑出画面、声音、节奏三个维度的问题，逐条给出改法，这类复盘往往比成功经验更容易获得信任。</p>
+        </article>
+        <article class="article">
+          <h3>方向四：把工具用法讲透一件事</h3>
+          <div class="meta">选题策划 · 适合工具测评类账号</div>
+          <p>不铺开介绍全部功能，只讲一个具体动作，比如如何用自动字幕减少排版时间。讲透一件小事，比泛泛而谈更符合短视频的信息容量。</p>
+        </article>
+      </div>
+
+      <div class="stats-band">
+        <div class="stat"><b>48%</b><span>前三秒决定观众是否继续观看的样本比例</span></div>
+        <div class="stat"><b>90 秒</b><span>多数教程类小视频的推荐时长区间上限</span></div>
+        <div class="stat"><b>3 条</b><span>同一选题建议准备的不同开场版本</span></div>
+        <div class="stat"><b>每周 3 更</b><span>可持续的稳定更新节奏建议</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 工具清单 -->
+  <section id="tools" aria-labelledby="toolsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Toolkit</span>
+        <h2 id="toolsTitle">工具清单：让78变大的小视频创作装备</h2>
+        <p>设备不必一步到位。下面按预算从低到高排列，每一项都说明它能解决什么具体问题，避免买回用不上的装备。</p>
+      </div>
+      <div class="grid grid-4">
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1512499617640-c74ae3a79d37?auto=format&fit=crop&w=600&q=70" alt="手机稳定支架与桌面三脚架，用于固定机位拍摄小视频" loading="lazy" width="600" height="400"></figure>
+          <div class="card-body"><span class="badge">基础</span><h3>稳定支架</h3><p>解决画面抖动与机位不统一的问题，是所有装备里性价比最高的一项。</p></div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=600&q=70" alt="领夹麦克风特写，用于小视频口播收音" loading="lazy" width="600" height="400"></figure>
+          <div class="card-body"><span class="badge">音频</span><h3>领夹麦克风</h3><p>人声清晰度直接影响完播率。安静环境下，一支领夹麦足以解决大部分收音问题。</p></div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1567443024551-f3e3cc2be870?auto=format&fit=crop&w=600&q=70" alt="便携补光灯在桌面使用，为小视频拍摄提供柔和正面光" loading="lazy" width="600" height="400"></figure>
+          <div class="card-body"><span class="badge">光线</span><h3>便携补光灯</h3><p>阴天或夜晚的备用方案，柔光罩能让面部光线更均匀，避免生硬的阴影。</p></div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?auto=format&fit=crop&w=600&q=70" alt="笔记本记录小视频剪辑流程与快捷键，配合手机视频剪辑教程使用" loading="lazy" width="600" height="400"></figure>
+          <div class="card-body"><span class="badge">软技能</span><h3>剪辑笔记</h3><p>把常用快捷键、字幕模板、导出参数记下来，第二次剪辑能省下一半时间。</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">FAQ</span>
+        <h2 id="faqTitle">常见问题解答</h2>
+        <p>关于让78变大的小视频创作，以下问题被问得最多。点击标题即可展开答案。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">没有专业设备，能拍出合格的小视频吗？<span class="ic" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以。手机在充足自然光下的画质已能满足大多数平台要求。真正影响观感的是机位稳定、收音清晰与节奏紧凑，这三项都可以通过技巧而非设备解决。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一条小视频控制在多长比较合适？<span class="ic" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>教程与方法类内容建议 45 至 90 秒，情绪向内容可压缩到 15 至 30 秒。判断标准很简单：信息讲完就结束，不为了凑时长保留废话。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么我的视频完播率总是很低？<span class="ic" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>多数情况是开场太慢或信息密度不足。检查前三秒有没有明确的问题或结论，中段是否每五到八秒出现一次信息点，结尾是否给出了继续观看或互动的理由。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">短视频拍摄技巧需要专门学习吗？<span class="ic" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>先掌握构图、光线、收音三件基础事即可开拍。熟练之后再研究运镜与调色，否则容易陷入参数细节而迟迟不敢发布第一条作品。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">手机视频剪辑教程应该从哪里入门？<span class="ic" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>建议从“剪掉停顿、加字幕、配音乐、调音量、导出”五个动作开始。把一条素材完整走完这五步，比看十个分散的功能讲解更有效。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">选题总是枯竭怎么办？<span class="ic" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>准备一个选题池，按“问题、误区、对比、工具、复盘”五类各存三条。每次拍摄前从池中挑选，避免临时起意导致的仓促与重复。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2 id="ctaTitle">订阅每周小视频创作简报</h2>
+        <p>每周一封邮件，汇总当周新增的让78变大的小视频案例、拍摄技巧与剪辑流程笔记，附可直接复用的脚本模板。</p>
+        <form class="inline-form" id="subForm">
+          <label for="email" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">邮箱地址</label>
+          <input id="email" type="email" placeholder="请输入你的邮箱" required>
+          <button type="submit">立即订阅</button>
+        </form>
+        <p class="form-msg" id="subMsg" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>让78变大的小视频</h4>
+        <p>专注短视频创作方法的内容站点，围绕短视频拍摄技巧、手机视频剪辑教程与选题策划，提供可执行的创作流程与案例参考。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul class="foot-list">
+          <li><a href="#methods">创作方法</a></li>
+          <li><a href="#cases">案例库</a></li>
+          <li><a href="#topics">选题方向</a></li>
+          <li><a href="#tools">工具清单</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门长尾</h4>
+        <ul class="foot-list">
+          <li><a href="#cases">十五秒三段式开场</a></li>
+          <li><a href="#topics">手机视频剪辑教程</a></li>
+          <li><a href="#methods">短视频拍摄技巧</a></li>
+          <li><a href="#faq">完播率提升方法</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与合作</h4>
+        <ul class="foot-list">
+          <li>邮箱：hello@videogrow78.cn</li>
+          <li>内容投稿：投稿通道长期开放</li>
+          <li>更新时间：2026 年 12 月 3 日</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 让78变大的小视频 · 保留所有权利</span>
+      <span>本站内容为创作方法分享，部分图片来自第三方资源库。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('nav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* ---------- 返回顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 点赞 ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.dataset.likes, 10);
+      var on = btn.classList.toggle('on');
+      span.textContent = on ? base + 1 : base;
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      showToast(on ? '已点赞，感谢你的支持' : '已取消点赞');
+    });
+  });
+
+  /* ---------- 标签筛选 ---------- */
+  var filters = document.getElementById('filters');
+  var grid = document.getElementById('caseGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var emptyHint = document.getElementById('emptyHint');
+  var current = 'all';
+
+  function applyFilter(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var match = (current === 'all' || card.dataset.cat === current);
+      card.classList.toggle('hide', !match);
+      if(match) visible++;
+    });
+    emptyHint.classList.toggle('hide', visible > 0);
+  }
+  filters.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    filters.querySelectorAll('.chip').forEach(function(c){ c.classList.remove('on'); });
+    btn.classList.add('on');
+    current = btn.dataset.filter;
+    applyFilter();
+  });
+
+  /* ---------- 搜索过滤 ---------- */
+  var searchForm = document.getElementById('searchForm');
+  var qInput = document.getElementById('q');
+  function doSearch(){
+    var kw = qInput.value.trim().toLowerCase();
+    if(!kw){
+      current = 'all';
+      filters.querySelectorAll('.chip').forEach(function(c){
+        c.classList.toggle('on', c.dataset.filter === 'all');
+      });
+      applyFilter();
+      return;
+    }
+    var visible = 0;
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var match = text.indexOf(kw) !== -1;
+      card.classList.toggle('hide', !match);
+      if(match) visible++;
+    });
+    emptyHint.classList.toggle('hide', visible > 0);
+    showToast(visible > 0 ? '找到 ' + visible + ' 条相关案例' : '没有匹配案例，试试其他关键词');
+  }
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    doSearch();
+  });
+  qInput.addEventListener('input', function(){
+    if(qInput.value.trim() === ''){ doSearch(); }
+  });
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- 订阅表单 ---------- */
+  var subForm = document.getElementById('subForm');
+  var subMsg = document.getElementById('subMsg');
+  var email = document.getElementById('email');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = email.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if(!ok){
+      subMsg.textContent = '邮箱格式似乎不正确，请检查后再提交。';
+      subMsg.style.color = '#ffd9c7';
+      return;
+    }
+    subMsg.textContent = '订阅成功，简报将在每周一发送到 ' + val + '。';
+    subMsg.style.color = '#c9f2d6';
+    email.value = '';
+    showToast('订阅成功');
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){ a.classList.toggle('active', i === idx); });
+  }, {passive:true});
+
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Brand",
+      "name": "让78变大的小视频",
+      "url": "https://www.videogrow78.cn/",
+      "description": "专注短视频创作方法的内容品牌，覆盖短视频拍摄技巧、手机视频剪辑教程与选题策划。"
+    },
+    {
+      "@type": "WebSite",
+      "name": "让78变大的小视频",
+      "url": "https://www.videogrow78.cn/",
+      "inLanguage": "zh-CN",
+      "publisher": {"@id": "https://www.videogrow78.cn/#brand"}
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "没有专业设备，能拍出合格的小视频吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "可以。手机在充足自然光下的画质已能满足大多数平台要求，影响观感的关键是机位稳定、收音清晰与节奏紧凑。"}
+        },
+        {
+          "@type": "Question",
+          "name": "一条小视频控制在多长比较合适？",
+          "acceptedAnswer": {"@type": "Answer", "text": "教程与方法类内容建议 45 至 90 秒，情绪向内容可压缩到 15 至 30 秒，信息讲完即结束。"}
+        },
+        {
+          "@type": "Question",
+          "name": "手机视频剪辑教程应该从哪里入门？",
+          "acceptedAnswer": {"@type": "Answer", "text": "从剪掉停顿、加字幕、配音乐、调音量、导出五个动作开始，完整走完一条素材即可。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
