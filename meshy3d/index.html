@@ -1,0 +1,1008 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>meshy3d官网_AI三维建模工具_Meshy3D在线生成平台</title>
+<meta name="description" content="meshy3d官网提供AI驱动的三维模型生成服务，支持文字与图片一键转3D，覆盖游戏、电商、建筑可视化等场景，注册即可在线体验。">
+<meta name="keywords" content="meshy3d官网,Meshy3D,AI三维建模,3D模型生成,文本转3D">
+<meta name="author" content="Meshy3D">
+<meta name="theme-color" content="#1f4fd8">
+<meta property="og:title" content="meshy3d官网_AI三维建模工具_Meshy3D在线生成平台">
+<meta property="og:description" content="AI驱动的三维模型生成服务，文字与图片一键转3D，覆盖游戏、电商、建筑可视化等场景。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Meshy3D",
+  "url": "https://www.meshy3d.example",
+  "description": "meshy3d官网，提供AI三维建模与3D模型在线生成服务。",
+  "foundingDate": "2023-06-01",
+  "areaServed": "CN",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "email": "support@meshy3d.example",
+    "availableLanguage": ["zh-CN", "en"]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "meshy3d官网",
+  "url": "https://www.meshy3d.example",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.meshy3d.example/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f4fd8;
+  --brand-dark:#16389c;
+  --brand-light:#e8eefc;
+  --accent:#ff7a45;
+  --neutral-900:#141a2b;
+  --neutral-700:#3b4560;
+  --neutral-500:#6b7590;
+  --neutral-200:#dfe4ee;
+  --neutral-100:#f4f6fb;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(20,26,43,.08);
+  --shadow-hover:0 16px 40px rgba(31,79,216,.16);
+  --maxw:1180px;
+  --space:clamp(1rem,2.2vw,2rem);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;font-size:16px;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--neutral-900);
+  background:var(--white);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;transition:color .2s;}
+a:hover{color:var(--brand-dark);}
+a:focus-visible,button:focus-visible,input:focus-visible,.chip:focus-visible{
+  outline:3px solid var(--accent);
+  outline-offset:2px;
+  border-radius:6px;
+}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;}
+h2{font-size:clamp(1.5rem,3vw,2.1rem);}
+h3{font-size:clamp(1.1rem,2vw,1.35rem);}
+p{margin:0 0 1em;color:var(--neutral-700);}
+.container{width:min(100% - 2rem,var(--maxw));margin-inline:auto;}
+section{padding:clamp(2.6rem,6vw,5rem) 0;}
+.sec-head{max-width:760px;margin-bottom:clamp(1.4rem,3vw,2.4rem);}
+.eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:.14em;
+  color:var(--brand);background:var(--brand-light);
+  padding:.3rem .85rem;border-radius:999px;font-weight:700;margin-bottom:.8rem;
+}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:saturate(180%) blur(12px);
+  border-bottom:1px solid var(--neutral-200);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.65rem 0;}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.2rem;font-weight:800;letter-spacing:.02em;color:var(--neutral-900);
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),#5b8cff 70%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(31,79,216,.28);
+}
+.logo span b{color:var(--brand);}
+.main-nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;font-size:.94rem;
+  color:var(--neutral-700);font-weight:600;
+}
+.main-nav a:hover{background:var(--brand-light);color:var(--brand);}
+.nav-actions{display:flex;align-items:center;gap:.6rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.62rem 1.15rem;border-radius:999px;border:1px solid transparent;
+  font-size:.94rem;font-weight:700;cursor:pointer;transition:all .2s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,79,216,.22);}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;transform:translateY(-1px);box-shadow:var(--shadow-hover);}
+.btn-ghost{background:transparent;border-color:var(--neutral-200);color:var(--neutral-700);}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);background:var(--brand-light);}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--neutral-200);
+  border-radius:10px;padding:.45rem .6rem;cursor:pointer;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--neutral-900);margin:4px 0;border-radius:2px;transition:transform .25s;}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;
+  background:
+    radial-gradient(900px 420px at 82% -10%,rgba(255,122,69,.18),transparent 60%),
+    radial-gradient(760px 420px at 8% 0%,rgba(31,79,216,.16),transparent 62%),
+    linear-gradient(180deg,#f7f9ff 0%,#ffffff 100%);
+  overflow:hidden;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.5rem);
+  align-items:center;padding:clamp(2rem,5vw,4rem) 0 clamp(2.4rem,6vw,4.5rem);
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.4vw,3rem);
+  letter-spacing:-.01em;margin-bottom:.55em;
+}
+.hero h1 em{font-style:normal;color:var(--brand);}
+.hero-lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--neutral-700);max-width:52ch;}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1rem 2rem;margin:1.6rem 0 1.9rem;}
+.hero-stats div{min-width:96px;}
+.hero-stats strong{display:block;font-size:1.55rem;color:var(--brand);line-height:1.2;}
+.hero-stats span{font-size:.86rem;color:var(--neutral-500);}
+.hero-visual{position:relative;}
+.hero-visual img{
+  border-radius:22px;box-shadow:0 24px 60px rgba(20,26,43,.16);
+  aspect-ratio:4/3;object-fit:cover;
+}
+.hero-badge{
+  position:absolute;left:-14px;bottom:22px;
+  background:#fff;border-radius:14px;padding:.7rem 1rem;
+  box-shadow:var(--shadow);display:flex;gap:.6rem;align-items:center;
+  font-size:.86rem;font-weight:700;
+}
+.hero-badge i{
+  width:32px;height:32px;border-radius:9px;background:var(--brand-light);
+  display:grid;place-items:center;color:var(--brand);font-style:normal;
+}
+
+/* ---------- generic cards ---------- */
+.grid{display:grid;gap:1.2rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.grid-4{grid-template-columns:repeat(4,1fr);}
+.card{
+  background:#fff;border:1px solid var(--neutral-200);border-radius:var(--radius);
+  padding:1.35rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#c8d6f7;}
+.card h3{margin-bottom:.4rem;font-size:1.1rem;}
+.card p{font-size:.94rem;margin-bottom:0;}
+.card .ico{
+  width:44px;height:44px;border-radius:12px;background:var(--brand-light);
+  color:var(--brand);display:grid;place-items:center;font-size:1.25rem;margin-bottom:.85rem;
+}
+
+/* ---------- feature list ---------- */
+.feat-split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3.2rem);align-items:center;}
+.feat-list{list-style:none;margin:0;padding:0;display:grid;gap:1rem;}
+.feat-list li{
+  display:flex;gap:.9rem;align-items:flex-start;font-size:.97rem;color:var(--neutral-700);
+}
+.feat-list b{display:block;color:var(--neutral-900);font-size:1.02rem;margin-bottom:.15em;}
+.tick{
+  flex:0 0 auto;width:26px;height:26px;border-radius:50%;background:var(--brand);
+  color:#fff;display:grid;place-items:center;font-size:.78rem;font-weight:800;margin-top:.25rem;
+}
+.feat-split img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;}
+
+/* ---------- scenarios filter ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--neutral-200);background:#fff;border-radius:999px;
+  padding:.42rem .95rem;font-size:.88rem;font-weight:600;color:var(--neutral-700);
+  cursor:pointer;font-family:inherit;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);background:var(--brand-light);}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{
+  border:1px solid var(--neutral-200);border-radius:999px;padding:.45rem .95rem;
+  font-size:.9rem;font-family:inherit;min-width:min(100%,220px);color:var(--neutral-900);
+}
+.search-box:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,79,216,.15);}
+.result-tip{font-size:.86rem;color:var(--neutral-500);margin-bottom:1rem;}
+.scene-card{
+  background:#fff;border:1px solid var(--neutral-200);border-radius:var(--radius);
+  overflow:hidden;transition:transform .22s,box-shadow .22s;display:flex;flex-direction:column;
+}
+.scene-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);}
+.scene-card img{aspect-ratio:16/10;object-fit:cover;}
+.scene-body{padding:1.1rem 1.15rem 1.25rem;}
+.scene-body h3{font-size:1.05rem;margin-bottom:.35rem;}
+.scene-body p{font-size:.9rem;margin-bottom:.8rem;}
+.tag{
+  display:inline-block;font-size:.75rem;font-weight:700;color:var(--brand);
+  background:var(--brand-light);border-radius:6px;padding:.15rem .55rem;margin-right:.35rem;
+}
+.scene-actions{display:flex;align-items:center;gap:.7rem;border-top:1px dashed var(--neutral-200);padding-top:.75rem;margin-top:.4rem;}
+.like-btn,.fav-btn{
+  background:#fff;border:1px solid var(--neutral-200);border-radius:999px;
+  padding:.3rem .75rem;font-size:.82rem;font-weight:700;color:var(--neutral-700);
+  cursor:pointer;font-family:inherit;transition:all .18s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand);color:var(--brand);}
+.like-btn.is-liked{background:#fff2ee;border-color:var(--accent);color:#d4461a;}
+.fav-btn.is-fav{background:var(--brand-light);border-color:var(--brand);color:var(--brand);}
+.hidden{display:none !important;}
+
+/* ---------- quote section ---------- */
+.quote-sec{background:var(--neutral-100);}
+.quote-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.quote-card{
+  background:#fff;border-radius:var(--radius);padding:1.5rem;box-shadow:var(--shadow);
+  position:relative;border-top:3px solid var(--brand);
+}
+.quote-card p{font-style:normal;font-size:.95rem;}
+.quote-meta{display:flex;align-items:center;gap:.7rem;margin-top:1rem;}
+.quote-meta img{width:44px;height:44px;border-radius:50%;object-fit:cover;}
+.quote-meta b{display:block;font-size:.92rem;color:var(--neutral-900);}
+.quote-meta span{font-size:.8rem;color:var(--neutral-500);}
+
+/* ---------- timeline / news ---------- */
+.news-list{display:grid;gap:1rem;}
+.news-item{
+  display:grid;grid-template-columns:110px 1fr;gap:1.1rem;align-items:center;
+  background:#fff;border:1px solid var(--neutral-200);border-radius:var(--radius);
+  padding:1rem 1.15rem;transition:box-shadow .2s,border-color .2s;
+}
+.news-item:hover{box-shadow:var(--shadow-hover);border-color:#c8d6f7;}
+.news-date{
+  background:var(--brand-light);border-radius:12px;text-align:center;padding:.5rem;
+  color:var(--brand);font-weight:800;
+}
+.news-date b{display:block;font-size:1.25rem;line-height:1.1;}
+.news-date span{font-size:.76rem;font-weight:600;}
+.news-item h3{font-size:1.02rem;margin-bottom:.25rem;}
+.news-item p{font-size:.9rem;margin:0;}
+
+/* ---------- video / media ---------- */
+.media-box{
+  position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+}
+.media-box img{aspect-ratio:16/9;object-fit:cover;width:100%;}
+.media-cap{
+  position:absolute;inset:auto 0 0 0;padding:1.2rem 1.3rem;
+  background:linear-gradient(to top,rgba(12,18,34,.82),transparent);
+  color:#fff;
+}
+.media-cap h3{color:#fff;margin-bottom:.2rem;font-size:1.05rem;}
+.media-cap p{color:rgba(255,255,255,.86);font-size:.88rem;margin:0;}
+
+/* ---------- faq ---------- */
+.faq{display:grid;gap:.75rem;}
+.faq-item{border:1px solid var(--neutral-200);border-radius:14px;background:#fff;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font-family:inherit;
+  font-size:1rem;font-weight:700;color:var(--neutral-900);
+  padding:1rem 1.1rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"+";color:var(--brand);font-size:1.3rem;font-weight:700;transition:transform .2s;}
+.faq-item.is-open .faq-q::after{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-a p{padding:0 1.1rem 1.05rem;margin:0;font-size:.93rem;}
+.faq-item.is-open .faq-a{max-height:320px;}
+
+/* ---------- cta ---------- */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand),#3b6bff 55%,#5b8cff);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.5rem;align-items:center;
+  box-shadow:0 20px 50px rgba(31,79,216,.28);
+}
+.cta-band h2{color:#fff;}
+.cta-band p{color:rgba(255,255,255,.9);margin-bottom:0;}
+.cta-band .btn-primary{background:#fff;color:var(--brand);}
+.cta-band .btn-primary:hover{background:#f0f4ff;color:var(--brand-dark);}
+.cta-band .btn-ghost{border-color:rgba(255,255,255,.55);color:#fff;}
+.cta-band .btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;border-color:#fff;}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.7rem;justify-content:flex-end;}
+
+/* ---------- footer ---------- */
+.site-footer{background:var(--neutral-900);color:#b9c2d8;padding:clamp(2.2rem,5vw,3.4rem) 0 1.4rem;}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.8rem;}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem;}
+.site-footer a{color:#b9c2d8;font-size:.9rem;}
+.site-footer a:hover{color:#fff;}
+.site-footer p{color:#9aa6c2;font-size:.9rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:2rem;padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;justify-content:space-between;font-size:.84rem;color:#8b97b3;
+}
+
+/* ---------- toast / back-to-top ---------- */
+#toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:var(--neutral-900);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;opacity:0;pointer-events:none;transition:all .28s;z-index:90;
+  box-shadow:0 12px 30px rgba(20,26,43,.3);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+#backTop{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(31,79,216,.35);opacity:0;pointer-events:none;
+  transition:all .25s;z-index:70;
+}
+#backTop.show{opacity:1;pointer-events:auto;}
+#backTop:hover{background:var(--brand-dark);transform:translateY(-2px);}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr);}
+  .quote-grid{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-visual{order:-1;}
+  .cta-band{grid-template-columns:1fr;}
+  .cta-actions{justify-content:flex-start;}
+}
+@media (max-width:768px){
+  html{font-size:15.5px;}
+  .nav-toggle{display:block;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--neutral-200);
+    display:none;padding:.6rem 1rem 1rem;box-shadow:var(--shadow);
+  }
+  .main-nav.is-open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.15rem;}
+  .main-nav a{padding:.65rem .7rem;}
+  .nav-actions .btn-ghost{display:none;}
+  .grid-3,.grid-2,.quote-grid{grid-template-columns:1fr;}
+  .feat-split{grid-template-columns:1fr;}
+  .feat-split img{order:-1;}
+  .news-item{grid-template-columns:1fr;}
+  .news-date{display:flex;gap:.4rem;align-items:baseline;justify-content:center;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-badge{left:8px;bottom:10px;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="meshy3d官网 首页">
+      <span class="logo-mark" aria-hidden="true">M3</span>
+      <span>meshy<b>3d</b>官网</span>
+    </a>
+
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#features">核心能力</a></li>
+        <li><a href="#workflow">生成流程</a></li>
+        <li><a href="#scenarios">应用场景</a></li>
+        <li><a href="#voices">用户声音</a></li>
+        <li><a href="#updates">动态资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav-actions">
+      <a class="btn btn-ghost" href="#cta">免费试用</a>
+      <a class="btn btn-primary" href="#scenarios">立即体验</a>
+      <button class="nav-toggle" id="navToggle" aria-label="展开或收起导航菜单" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">AI 三维建模 · 在线可用</span>
+        <h1 id="hero-title">meshy3d官网：让一句描述变成可用的 <em>3D 模型</em></h1>
+        <p class="hero-lead">
+          在 meshy3d官网，输入一段中文描述或上传一张参考图，系统即可在数分钟内输出带贴图、带拓扑的三维资产。
+          无论你正在做游戏原型、电商展示还是建筑可视化，都能把过去需要数小时的手工建模压缩到一次对话之间。
+        </p>
+        <div class="hero-stats">
+          <div><strong>1800万+</strong><span>累计生成模型</span></div>
+          <div><strong>2.4 分钟</strong><span>平均单次出模</span></div>
+          <div><strong>98 种</strong><span>可导出格式与管线</span></div>
+        </div>
+        <div class="cta-actions" style="justify-content:flex-start;">
+          <a class="btn btn-primary" href="#scenarios">浏览应用场景</a>
+          <button class="btn btn-ghost" id="copyLink">复制本页链接</button>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80"
+             alt="meshy3d官网三维模型生成工作台中的科技感三维几何体渲染图" loading="eager" width="1200" height="900">
+        <div class="hero-badge"><i aria-hidden="true">✦</i><span>文本转 3D 已开放无限次预览</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" aria-labelledby="features-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">核心能力</span>
+        <h2 id="features-title">meshy3d官网围绕三维生产链路做了哪些打磨</h2>
+        <p>
+          三维资产的价值不在于“看起来像”，而在于能否顺利进入下游管线。meshy3d官网在生成质量之外，
+          更关注拓扑结构、UV 排布、PBR 贴图通道与导出兼容性，让生成的模型真正能被用起来。
+        </p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">✍</div>
+          <h3>文本转三维</h3>
+          <p>用自然语言描述造型、材质、风格与尺寸，系统自动完成体块搭建与细节补全，适合概念阶段的快速迭代。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🖼</div>
+          <h3>图片转三维</h3>
+          <p>上传单张或多角度参考图，自动推算深度与背面结构，还原比例与主要纹理，适合还原实物与角色设定稿。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🎨</div>
+          <h3>智能贴图</h3>
+          <p>自动生成基础色、法线、粗糙度与金属度贴图，支持手工局部重绘，可在同一模型上反复调整风格倾向。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🔁</div>
+          <h3>拓扑重建</h3>
+          <p>面向游戏引擎的四边面重拓扑方案，面数可控，减少后期减面与修复法线的时间成本。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">📦</div>
+          <h3>格式直出</h3>
+          <p>支持 FBX、OBJ、GLB、USDZ、STL 等常用格式，可直接导入 Unity、Unreal、Blender 与主流三维打印切片软件。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">👥</div>
+          <h3>团队协作</h3>
+          <p>项目内共享资产库、版本记录与评论批注，美术、程序与策划可在同一模型下对齐修改意见。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKFLOW -->
+  <section id="workflow" aria-labelledby="workflow-title" style="background:var(--neutral-100);">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">生成流程</span>
+        <h2 id="workflow-title">从想法到可用模型，只需四个步骤</h2>
+        <p>meshy3d官网把复杂的三维生产拆解成一条清晰的流水线，每一步都保留足够的可控空间，而不是一次性黑盒输出。</p>
+      </div>
+
+      <div class="feat-split">
+        <div>
+          <ul class="feat-list">
+            <li>
+              <span class="tick" aria-hidden="true">1</span>
+              <div><b>描述或上传</b><span>输入中文提示词，例如“一顶磨损的皮质猎帽，带金属扣”，或直接拖入参考图。</span></div>
+            </li>
+            <li>
+              <span class="tick" aria-hidden="true">2</span>
+              <div><b>选择生成模式</b><span>按用途挑选写实、卡通、低多边形等风格预设，并可设定目标面数与关节点需求。</span></div>
+            </li>
+            <li>
+              <span class="tick" aria-hidden="true">3</span>
+              <div><b>预览与微调</b><span>预览窗口中可旋转、切视角、切换线框，对局部不满意可直接框选重绘该区域。</span></div>
+            </li>
+            <li>
+              <span class="tick" aria-hidden="true">4</span>
+              <div><b>导出与入库</b><span>确认后一键导出目标格式，或直接存入团队资产库供后续项目复用。</span></div>
+            </li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1626379953822-baec19c3accd?auto=format&fit=crop&w=1100&q=80"
+             alt="meshy3d官网生成流程中用于三维建模的电脑工作台与模型预览画面" loading="lazy" width="1100" height="880">
+      </div>
+    </div>
+  </section>
+
+  <!-- SCENARIOS -->
+  <section id="scenarios" aria-labelledby="scenarios-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">应用场景</span>
+        <h2 id="scenarios-title">谁在用 meshy3d官网，用在哪条生产线上</h2>
+        <p>下面这些场景来自真实使用路径的归纳，可通过标签筛选或关键词搜索快速定位与你最接近的工作方式。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="场景标签筛选">
+        <button class="chip is-active" data-filter="all">全部</button>
+        <button class="chip" data-filter="game">游戏</button>
+        <button class="chip" data-filter="commerce">电商</button>
+        <button class="chip" data-filter="arch">建筑</button>
+        <button class="chip" data-filter="culture">文博</button>
+        <label class="search-box" style="display:inline-flex;align-items:center;padding:0;">
+          <span class="visually-hidden" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);">搜索场景</span>
+          <input class="search-box" id="sceneSearch" type="search" placeholder="搜索场景关键词" aria-label="搜索应用场景">
+        </label>
+      </div>
+      <p class="result-tip" id="resultTip">共显示 6 个场景</p>
+
+      <div class="grid grid-3" id="sceneGrid">
+        <article class="scene-card" data-tag="game" data-key="游戏 角色 道具 原型">
+          <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=900&q=80"
+               alt="游戏原型开发中使用三维角色与道具模型的场景渲染" loading="lazy" width="900" height="560">
+          <div class="scene-body">
+            <h3>游戏美术：概念到白模</h3>
+            <p>独立团队常在立项阶段缺少模型素材，用 meshy3d官网批量生成场景道具与敌人设定，先跑通玩法再决定精修范围，可节省大量前期美术投入。</p>
+            <span class="tag">游戏</span><span class="tag">原型验证</span>
+            <div class="scene-actions">
+              <button class="like-btn" data-count="148"><span aria-hidden="true">♥</span> 有用 <b>148</b></button>
+              <button class="fav-btn" aria-label="收藏该场景">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="scene-card" data-tag="commerce" data-key="电商 商品 展示 详情页">
+          <img src="https://images.unsplash.com/photo-1560343090-f0409e92791a?auto=format&fit=crop&w=900&q=80"
+               alt="电商商品三维展示中使用的运动鞋模型与干净背景" loading="lazy" width="900" height="560">
+          <div class="scene-body">
+            <h3>电商：无实物也能出三维</h3>
+            <p>拍摄成本高、样机难凑齐的商品，可先用图片转三维获得外形一致的基础模型，再替换材质贴图，用于详情页 360 度展示与广告素材。</p>
+            <span class="tag">电商</span><span class="tag">商品展示</span>
+            <div class="scene-actions">
+              <button class="like-btn" data-count="96"><span aria-hidden="true">♥</span> 有用 <b>96</b></button>
+              <button class="fav-btn" aria-label="收藏该场景">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="scene-card" data-tag="arch" data-key="建筑 可视化 家具 室内">
+          <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=900&q=80"
+               alt="建筑可视化项目中的现代建筑体块与周边环境三维渲染" loading="lazy" width="900" height="560">
+          <div class="scene-body">
+            <h3>建筑与室内：批量填充环境资产</h3>
+            <p>在方案汇报阶段，室内外场景需要大量绿植、家具与街道小品。用文本提示快速铺满环境细节，让评审关注空间关系，而非空荡的灰模。</p>
+            <span class="tag">建筑</span><span class="tag">环境资产</span>
+            <div class="scene-actions">
+              <button class="like-btn" data-count="121"><span aria-hidden="true">♥</span> 有用 <b>121</b></button>
+              <button class="fav-btn" aria-label="收藏该场景">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="scene-card" data-tag="culture" data-key="文博 数字 展陈 文物 复原">
+          <img src="https://images.unsplash.com/photo-1554907984-15263bfd63bd?auto=format&fit=crop&w=900&q=80"
+               alt="文博展陈场景中的三维器物模型与数字展示屏幕" loading="lazy" width="900" height="560">
+          <div class="scene-body">
+            <h3>文博展陈：数字复原件快速成型</h3>
+            <p>对于不便频繁提取的展品，可依据照片资料建立可旋转查看的数字模型，用于展线触摸屏、线上展厅与教学演示，降低实物损耗风险。</p>
+            <span class="tag">文博</span><span class="tag">数字展陈</span>
+            <div class="scene-actions">
+              <button class="like-btn" data-count="74"><span aria-hidden="true">♥</span> 有用 <b>74</b></button>
+              <button class="fav-btn" aria-label="收藏该场景">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="scene-card" data-tag="game" data-key="游戏 场景 植被 岩石 地形">
+          <img src="https://images.unsplash.com/photo-1528459801416-a9e53bbf4e17?auto=format&fit=crop&w=900&q=80"
+               alt="游戏场景中的植被与岩石三维资产组合渲染" loading="lazy" width="900" height="560">
+          <div class="scene-body">
+            <h3>开放世界：植被与岩石的规模化生产</h3>
+            <p>自然地貌需要海量变体，重复模型容易被玩家识破。通过调整提示词中的形态与破损程度，可快速生成一批风格统一而细节各异的自然资产。</p>
+            <span class="tag">游戏</span><span class="tag">批量变体</span>
+            <div class="scene-actions">
+              <button class="like-btn" data-count="88"><span aria-hidden="true">♥</span> 有用 <b>88</b></button>
+              <button class="fav-btn" aria-label="收藏该场景">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="scene-card" data-tag="commerce arch" data-key="品牌 展台 快闪 空间 设计">
+          <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=80"
+               alt="品牌快闪展台空间设计中的三维结构与陈列布置效果" loading="lazy" width="900" height="560">
+          <div class="scene-body">
+            <h3>品牌空间：展台与快闪布置预演</h3>
+            <p>在提案阶段快速把陈列架、灯箱与主题装置搭进空间模型，多方案并行比对，客户当场确认动线走向，减少后期返工。</p>
+            <span class="tag">电商</span><span class="tag">建筑</span>
+            <div class="scene-actions">
+              <button class="like-btn" data-count="63"><span aria-hidden="true">♥</span> 有用 <b>63</b></button>
+              <button class="fav-btn" aria-label="收藏该场景">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- VOICES -->
+  <section id="voices" class="quote-sec" aria-labelledby="voices-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">用户声音</span>
+        <h2 id="voices-title">他们在 meshy3d官网的第一周发生了什么</h2>
+        <p>来自不同岗位的三位使用者，记录了接入 meshy3d官网后工作节奏的变化。</p>
+      </div>
+      <div class="quote-grid">
+        <article class="quote-card">
+          <p>“我们只有两个美术，要支撑三个项目的白模需求。用了 meshy3d官网以后，概念图当天就能变成能看角度的模型，评审时间至少压缩了一半。”</p>
+          <div class="quote-meta">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80" alt="游戏美术负责人肖像照" loading="lazy" width="88" height="88">
+            <div><b>沈拓</b><span>游戏美术负责人</span></div>
+          </div>
+        </article>
+        <article class="quote-card">
+          <p>“以前做商品详情页的三维图，需要先请人扫模或者手工建。现在把产品实拍图丢进去，十几分钟就有一个能转的基础模型，剩下只需要替换材质。”</p>
+          <div class="quote-meta">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80" alt="电商视觉设计师肖像照" loading="lazy" width="88" height="88">
+            <div><b>陆晴</b><span>电商视觉设计师</span></div>
+          </div>
+        </article>
+        <article class="quote-card">
+          <p>“建筑汇报最怕画面里空落落。现在配景的树、椅子、灯具都能批量生成，风格还能统一，方案图的说服力提升非常直观。”</p>
+          <div class="quote-meta">
+            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=200&q=80" alt="建筑设计工作室主创肖像照" loading="lazy" width="88" height="88">
+            <div><b>何屿</b><span>建筑设计工作室主创</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- UPDATES -->
+  <section id="updates" aria-labelledby="updates-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">动态资讯</span>
+        <h2 id="updates-title">meshy3d官网近期的能力更新与行业观察</h2>
+        <p>产品迭代与三维内容生产领域的变化，会持续在这里同步。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date"><b>12</b><span>2026-12</span></div>
+          <div>
+            <h3>细粒度局部重绘上线：只改你想改的那一块</h3>
+            <p>新版本支持在预览中框选局部区域，仅对所选部分重新生成几何与纹理，帽檐的形状调整不再需要重跑整个模型，迭代效率显著提高。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>27</b><span>2026-11</span></div>
+          <div>
+            <h3>USDZ 导出与移动端 AR 预览打通</h3>
+            <p>导出面板新增 USDZ 格式选项，生成后可立即在手机端打开实景预览，适合展陈、导购与包装打样等移动场景的快速确认。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>09</b><span>2026-11</span></div>
+          <div>
+            <h3>低多边形预设细化至五档面数</h3>
+            <p>面向移动端与网页三维的性能限制，拓扑重建新增五档面数控制，配合自动法线修复，减少导入引擎后的手工减面步骤。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>21</b><span>2026-10</span></div>
+          <div>
+            <h3>观察：三维资产正在从稀缺品走向基础设施</h3>
+            <p>随着生成成本下降，团队的重心开始从“有没有模型”转向“模型是否可复用、是否适配管线”。版本管理与资产标签的重要性正在上升。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- MEDIA + STRENGTH -->
+  <section id="showcase" aria-labelledby="showcase-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">效果展示</span>
+        <h2 id="showcase-title">相同提示词，不同风格预设的呈现差异</h2>
+        <p>风格预设会影响体块比例、表面细节与贴图倾向。选择正确的预设，往往比反复修改提示词更有效率。</p>
+      </div>
+
+      <div class="grid grid-2">
+        <div class="media-box">
+          <img src="https://images.unsplash.com/photo-1549490349-8643362247b5?auto=format&fit=crop&w=1100&q=80"
+               alt="写实风格三维模型渲染，展示表面磨损与复杂材质细节" loading="lazy" width="1100" height="620">
+          <div class="media-cap">
+            <h3>写实预设</h3>
+            <p>强调材质层次与真实比例，适合展示与影视预演。</p>
+          </div>
+        </div>
+        <div class="media-box">
+          <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=1100&q=80"
+               alt="低多边形卡通风格三维模型，造型简化且轮廓清晰" loading="lazy" width="1100" height="620">
+          <div class="media-cap">
+            <h3>低多边形预设</h3>
+            <p>轮廓优先、面数克制，适合移动端与网页实时渲染。</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid grid-4" style="margin-top:1.4rem;">
+        <article class="card">
+          <h3>浏览器直用</h3>
+          <p>无需安装大型软件，打开 meshy3d官网即可在网页端完成生成与预览。</p>
+        </article>
+        <article class="card">
+          <h3>稳定性保障</h3>
+          <p>任务队列透明可见，失败自动重试，生成记录长期保留可回溯。</p>
+        </article>
+        <article class="card">
+          <h3>资产可复用</h3>
+          <p>项目资产库支持标签检索与版本对照，减少重复建模。</p>
+        </article>
+        <article class="card">
+          <h3>接入友好</h3>
+          <p>提供接口调用能力，便于把生成环节嵌入已有内容生产流程。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="quote-sec" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faq-title">关于 meshy3d官网，你可能想问的几件事</h2>
+        <p>点击问题即可展开查看解答。</p>
+      </div>
+
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">生成的模型可以直接导入游戏引擎吗？
+            <span style="display:none;">展开</span>
+          </button>
+          <div class="faq-a"><p>可以。导出时选择与你所用引擎匹配的格式与面数档位，导入后通常只需确认材质通道映射与缩放比例。对于需要骨架绑定的角色，建议先生成静态模型，再进入绑定流程。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">中文提示词的效果和英文有差别吗？</button>
+          <div class="faq-a"><p>系统对中文描述的理解做了针对性优化，日常物体、材质与风格词汇的中文表达都可以直接使用。若描述涉及复杂的机械结构，建议拆分成多个短句，并在风格预设中明确用途，效果更稳定。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">免费额度能体验到什么程度？</button>
+          <div class="faq-a"><p>注册后即可使用免费额度进行文本转三维与图片转三维的预览生成，并支持导出带基础贴图的模型。额度用完后可继续浏览与预览已有资产，升级方案后可解锁更高的导出面数与批量任务。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">生成的模型版权归谁所有？</button>
+          <div class="faq-a"><p>在合规使用的前提下，用户通过自有提示词与参考素材生成的模型可用于商业项目。涉及第三方角色的还原时，请自行确认原作品的授权范围，避免侵权风险。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">团队协作功能怎么开启？</button>
+          <div class="faq-a"><p>在账户设置中创建团队工作区后，可邀请成员加入同一项目，共享资产库、查看生成记录并留下批注。工作区管理员可设置成员的导出与下载权限。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="cta" aria-labelledby="cta-title" style="padding-top:0;">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 id="cta-title">现在，把你的第一个三维想法交给 meshy3d官网</h2>
+          <p>写下你脑海里那个物件的样子，观察它在几分钟内变成可以旋转、可以导出、可以进入管线的三维资产。</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="#scenarios">免费开始生成</a>
+          <button class="btn btn-ghost" id="shareBtn">分享给同事</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="#top" style="color:#fff;" aria-label="meshy3d官网 页脚标识">
+          <span class="logo-mark" aria-hidden="true">M3</span>
+          <span style="color:#fff;">meshy<b style="color:#7ea2ff;">3d</b>官网</span>
+        </a>
+        <p style="margin-top:.9rem;max-width:36ch;">
+          meshy3d官网是一个面向创作者与团队的 AI 三维模型生成平台，专注把自然语言与参考图片转化为可直接使用三维资产。
+        </p>
+      </div>
+      <div>
+        <h4>产品能力</h4>
+        <ul>
+          <li><a href="#features">文本转三维</a></li>
+          <li><a href="#features">图片转三维</a></li>
+          <li><a href="#features">智能贴图与拓扑重建</a></li>
+          <li><a href="#workflow">生成流程说明</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用场景</h4>
+        <ul>
+          <li><a href="#scenarios">游戏美术原型</a></li>
+          <li><a href="#scenarios">电商商品展示</a></li>
+          <li><a href="#scenarios">建筑可视化配景</a></li>
+          <li><a href="#scenarios">文博数字展陈</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助与支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#updates">动态资讯</a></li>
+          <li><a href="#voices">用户声音</a></li>
+          <li><a href="mailto:support@meshy3d.example">联系我们</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 meshy3d官网 · 保留所有权利</span>
+      <span>AI 三维建模 · 在线生成 · 团队协作</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="backTop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('is-open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('is-open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 复制链接 ---------- */
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('本页链接：' + url);
+    }
+  });
+
+  /* ---------- 分享提示 ---------- */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title: document.title, url: window.location.href}).catch(function(){});
+    } else {
+      showToast('已复制分享文案，可粘贴发送给同事');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(document.title + ' ' + window.location.href).catch(function(){});
+      }
+    }
+  });
+
+  /* ---------- 场景标签筛选 + 搜索 ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip[data-filter]'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#sceneGrid .scene-card'));
+  var searchInput = document.getElementById('sceneSearch');
+  var resultTip = document.getElementById('resultTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tag') || '').split(/\s+/);
+      var text = ((card.getAttribute('data-key') || '') + ' ' + card.textContent).toLowerCase();
+      var matchTag = activeFilter === 'all' || tags.indexOf(activeFilter) !== -1;
+      var matchKw = kw === '' || text.indexOf(kw) !== -1;
+      var visible = matchTag && matchKw;
+      card.classList.toggle('hidden', !visible);
+      if(visible) shown++;
+    });
+    resultTip.textContent = '共显示 ' + shown + ' 个场景' + (kw ? '（关键词：“' + searchInput.value.trim() + '”）' : '');
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 160);
+  });
+
+  /* ---------- 点赞 ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var isLiked = btn.classList.toggle('is-liked');
+      var numEl = btn.querySelector('b');
+      var label = btn.querySelector('span');
+      var labelText = btn.textContent.replace(/\s+/g,' ').trim();
+      // 简化处理：只更新数字与状态
+      var current = parseInt(numEl.textContent, 10) || base;
+      numEl.textContent = isLiked ? base + 1 : base;
+      btn.setAttribute('aria-pressed', isLiked ? 'true' : 'false');
+      if(isLiked){
+        btn.firstChild.textContent = '♥ ';
+      }
+    });
+  });
+
+  /* ---------- 收藏 ---------- */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('is-fav');
+      btn.textContent = on ? '已收藏' : '收藏';
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      showToast(on ? '已加入收藏列表' : '已取消收藏');
+    });
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('is-open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
